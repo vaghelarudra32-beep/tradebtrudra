@@ -1,0 +1,25 @@
+{
+  "name": "tradebyrudra",
+  "version": "1.0.0",
+  "description": "TradeByRudra — Production-oriented Spot & Futures Cryptocurrency Trading Platform for BTCUSD, ETHUSD, and PAXGUSD with Kraken Exchange Adapter, Demo Engine, Wallet System, Auth/2FA, and Admin Panel.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "lightweight-charts": "^4.2.3",
+    "mongoose": "^8.8.4",
+    "ws": "^8.18.0"
+  }
+}
